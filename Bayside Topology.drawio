@@ -75,7 +75,7 @@
           <mxGeometry height="60" width="80" x="165" y="410" as="geometry" />
         </mxCell>
         <mxCell id="vASIGnB92BhWsvrGmb1B-13" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/domain_controller.svg;points=[[0.509,0.02,0],[0.5,0.892,0],[0,0.544,0],[0.866,0.5,0],[0.774,0.118,0],[0.999,0.672,0],[0.001,0.877,0],[0.001,0.21,0]];labelPerimeter=1;" value="&lt;div&gt;Domain Controller&lt;/div&gt;" vertex="1">
-          <mxGeometry height="50" width="35" x="360" y="567.6" as="geometry" />
+          <mxGeometry height="50" width="35" x="350" y="550" as="geometry" />
         </mxCell>
         <mxCell id="vASIGnB92BhWsvrGmb1B-14" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.file_server;labelPerimeter=1;" value="File Server" vertex="1">
           <mxGeometry height="56" width="45" x="229.99" y="534" as="geometry" />
@@ -95,10 +95,10 @@
         <mxCell id="vASIGnB92BhWsvrGmb1B-21" edge="1" parent="1" source="vASIGnB92BhWsvrGmb1B-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.566;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vASIGnB92BhWsvrGmb1B-18">
           <mxGeometry relative="1" x="0.0651" as="geometry" />
         </mxCell>
-        <mxCell id="vASIGnB92BhWsvrGmb1B-22" edge="1" parent="1" source="vASIGnB92BhWsvrGmb1B-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.057;entryY=0.068;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vASIGnB92BhWsvrGmb1B-13">
-          <mxGeometry relative="1" x="0.2116" as="geometry">
+        <mxCell id="vASIGnB92BhWsvrGmb1B-22" edge="1" parent="1" source="vASIGnB92BhWsvrGmb1B-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.866;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vASIGnB92BhWsvrGmb1B-13">
+          <mxGeometry relative="1" x="0.28" as="geometry">
             <Array as="points">
-              <mxPoint x="412.5" y="571" />
+              <mxPoint x="412.5" y="575" />
             </Array>
           </mxGeometry>
         </mxCell>
