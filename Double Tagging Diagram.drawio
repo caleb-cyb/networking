@@ -1,9 +1,69 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="c-PS4pgbegjs16JlVGyK">
-    <mxGraphModel>
+    <mxGraphModel dx="1108" dy="756" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1200" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-5" edge="1" parent="1" source="QKZCZ-vkeUVhnsQQs2x_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QKZCZ-vkeUVhnsQQs2x_-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;div&gt;Attacker&lt;/div&gt;in VLAN 1" vertex="1">
+          <mxGeometry height="60" width="120" x="100" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-6" edge="1" parent="1" source="QKZCZ-vkeUVhnsQQs2x_-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QKZCZ-vkeUVhnsQQs2x_-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-3" parent="1" style="sketch=0;points=[[0.015,0.015,0],[0.985,0.015,0],[0.985,0.985,0],[0.015,0.985,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=l2_switch;fillColor=#FAFAFA;strokeColor=#005073;labelPerimeter=1;" value="Switch A" vertex="1">
+          <mxGeometry height="50" width="50" x="330" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-8" edge="1" parent="1" source="QKZCZ-vkeUVhnsQQs2x_-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QKZCZ-vkeUVhnsQQs2x_-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-4" parent="1" style="sketch=0;points=[[0.015,0.015,0],[0.985,0.015,0],[0.985,0.985,0],[0.015,0.985,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=l2_switch;fillColor=#FAFAFA;strokeColor=#005073;labelPerimeter=1;" value="Switch B" vertex="1">
+          <mxGeometry height="50" width="50" x="490" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#60a917;strokeColor=#2D7600;fontColor=#ffffff;" value="&lt;div&gt;Target&lt;/div&gt;&lt;div&gt;in VLAN 20&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-12" connectable="0" parent="1" style="group;fillColor=none;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="40" width="150" x="190" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-9" parent="QKZCZ-vkeUVhnsQQs2x_-12" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="1" vertex="1">
+          <mxGeometry height="40" width="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-20" edge="1" parent="QKZCZ-vkeUVhnsQQs2x_-12" source="QKZCZ-vkeUVhnsQQs2x_-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" y="-70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-10" parent="QKZCZ-vkeUVhnsQQs2x_-12" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#60a917;strokeColor=#2D7600;fontColor=#ffffff;" value="20" vertex="1">
+          <mxGeometry height="40" width="50" x="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-11" parent="QKZCZ-vkeUVhnsQQs2x_-12" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="data" vertex="1">
+          <mxGeometry height="40" width="50" x="100" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-13" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="40" width="150" x="340" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-15" parent="QKZCZ-vkeUVhnsQQs2x_-13" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#60a917;strokeColor=#2D7600;fontColor=#ffffff;" value="20" vertex="1">
+          <mxGeometry height="40" width="50" x="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-21" edge="1" parent="QKZCZ-vkeUVhnsQQs2x_-13" source="QKZCZ-vkeUVhnsQQs2x_-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;">
+          <mxGeometry relative="1" x="0.2766" as="geometry">
+            <mxPoint x="113" y="-70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-16" parent="QKZCZ-vkeUVhnsQQs2x_-13" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="data" vertex="1">
+          <mxGeometry height="40" width="50" x="100" as="geometry" />
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-22" edge="1" parent="1" source="QKZCZ-vkeUVhnsQQs2x_-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="595" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QKZCZ-vkeUVhnsQQs2x_-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="data" vertex="1">
+          <mxGeometry height="40" width="50" x="570" y="220" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
