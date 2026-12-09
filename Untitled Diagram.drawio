@@ -1,0 +1,22 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="E15IlNk3eieFSF3tmAq_">
+    <mxGraphModel dx="1846" dy="1260" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="evfGwgplpib8LaN66XVk-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);fillStyle=auto;strokeColor=light-dark(#000000,#EDEDED);gradientColor=default;" value="" vertex="1">
+          <mxGeometry height="750" width="810" x="20" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="evfGwgplpib8LaN66XVk-4" edge="1" parent="1" source="evfGwgplpib8LaN66XVk-2" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#000000,#000000);strokeWidth=10;" target="evfGwgplpib8LaN66XVk-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="830" as="sourcePoint" />
+            <mxPoint x="310" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="evfGwgplpib8LaN66XVk-6" parent="1" style="shape=mxgraph.signs.travel.stairs;html=1;pointerEvents=1;fillColor=#000000;strokeColor=none;verticalLabelPosition=bottom;verticalAlign=top;align=center;labelPerimeter=1;direction=north;" value="" vertex="1">
+          <mxGeometry height="370" width="375" x="20" y="777.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
